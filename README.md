@@ -69,7 +69,7 @@ pip install -r requirements.txt
 ```text
 forest-fires/
 │
-├── placeholder.ipynb        # Main analysis notebook
+├── Project_STAT587.ipynb        # Main analysis notebook
 ├── requirements.txt         # Python package dependencies
 └── README.md                # Project documentation
 ```
